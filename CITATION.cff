@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Efficient and Scalable Zero-Shot Influence Maximization via Structural Transfer Across Graphs"
+type: software
+authors:
+  - family-names: "Veisi"
+    given-names: "Farshid"
+  - family-names: "Berahmand"
+    given-names: "Kamal"
+  - family-names: "Taheri"
+    given-names: "Sona"
+  - family-names: "Jalili"
+    given-names: "Mahdi"
+repository-code: "https://github.com/mahnaz1/GLIDE-IM"
+version: 1.0.0
+license: MIT

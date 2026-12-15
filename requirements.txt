@@ -1,0 +1,10 @@
+numpy>=1.24
+scipy>=1.10
+networkx>=3.0
+torch>=2.0
+# the IMM teacher of the training ablation and the robustness experiment
+numba>=0.57
+# scripts/prepare_data.py only (reads the C. elegans GML file)
+igraph>=0.10
+# tests
+pytest>=7
