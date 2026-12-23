@@ -1,7 +1,6 @@
 # GLIDE-IM
 
  *Efficient and Scalable Zero-Shot Influence Maximization via Structural Transfer Across Graphs*
-by Farshid Veisi, Kamal Berahmand, Sona Taheri and Mahdi Jalili.
 
 GLIDE-IM learns a seeding policy per diffusion model and parameter regime on small synthetic graphs and applies it to
 unseen real networks without retraining. On a new network it needs only the graph, the diffusion model and the budget;
